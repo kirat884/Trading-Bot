@@ -11,7 +11,6 @@ from bot.logging_config import setup_logger
 load_dotenv()
 logger = setup_logger()
 
-
 class BinanceClient:
     def __init__(self):
         self.api_key = os.getenv("BINANCE_API_KEY")
